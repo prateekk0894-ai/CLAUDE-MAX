@@ -1,0 +1,396 @@
+{
+ "name": "Example office, 2 floors",
+ "occupancy": "E-I",
+ "bye_law": "NOT CONFIRMED",
+ "floors": 2,
+ "floor_height": 3.6,
+ "slab": 0.15,
+ "footprint": [
+  0,
+  0,
+  24,
+  15
+ ],
+ "clearance_mm": 25,
+ "rooms": [
+  {
+   "id": "stair-0",
+   "type": "stair",
+   "floor": 0,
+   "x0": 0,
+   "y0": 0,
+   "x1": 3.5,
+   "y1": 6,
+   "door": [
+    3.5,
+    3
+   ],
+   "sprinkler_exempt": "exit stair"
+  },
+  {
+   "id": "shaft-wet-0",
+   "type": "shaft_wet",
+   "floor": 0,
+   "x0": 0,
+   "y0": 6,
+   "x1": 3.5,
+   "y1": 7.2
+  },
+  {
+   "id": "toilet-m-0",
+   "type": "toilet",
+   "floor": 0,
+   "x0": 0,
+   "y0": 7.2,
+   "x1": 3.5,
+   "y1": 11,
+   "ceiling": 2.7
+  },
+  {
+   "id": "toilet-f-0",
+   "type": "toilet",
+   "floor": 0,
+   "x0": 0,
+   "y0": 11,
+   "x1": 3.5,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "lobby-0",
+   "type": "lobby",
+   "floor": 0,
+   "x0": 3.5,
+   "y0": 0,
+   "x1": 8,
+   "y1": 3.5,
+   "ceiling": 2.7
+  },
+  {
+   "id": "corridor-0",
+   "type": "corridor",
+   "floor": 0,
+   "x0": 3.5,
+   "y0": 3.5,
+   "x1": 5.5,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "shaft-hvac-0",
+   "type": "shaft_hvac",
+   "floor": 0,
+   "x0": 5.5,
+   "y0": 3.5,
+   "x1": 8,
+   "y1": 6
+  },
+  {
+   "id": "elec-0",
+   "type": "elec_room",
+   "floor": 0,
+   "x0": 5.5,
+   "y0": 6,
+   "x1": 8,
+   "y1": 9.5,
+   "sprinkler_exempt": "electrical room: clean agent"
+  },
+  {
+   "id": "shaft-elec-0",
+   "type": "shaft_elec",
+   "floor": 0,
+   "x0": 5.5,
+   "y0": 9.5,
+   "x1": 8,
+   "y1": 11
+  },
+  {
+   "id": "pantry-0",
+   "type": "pantry",
+   "floor": 0,
+   "x0": 5.5,
+   "y0": 11,
+   "x1": 8,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "office-0",
+   "type": "office",
+   "floor": 0,
+   "x0": 8,
+   "y0": 0,
+   "x1": 24,
+   "y1": 10.5,
+   "ceiling": 2.7
+  },
+  {
+   "id": "meeting-0",
+   "type": "meeting",
+   "floor": 0,
+   "x0": 8,
+   "y0": 10.5,
+   "x1": 14,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "cabin-1-0",
+   "type": "cabin",
+   "floor": 0,
+   "x0": 14,
+   "y0": 10.5,
+   "x1": 19,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "cabin-2-0",
+   "type": "cabin",
+   "floor": 0,
+   "x0": 19,
+   "y0": 10.5,
+   "x1": 24,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "stair-1",
+   "type": "stair",
+   "floor": 1,
+   "x0": 0,
+   "y0": 0,
+   "x1": 3.5,
+   "y1": 6,
+   "door": [
+    3.5,
+    3
+   ],
+   "sprinkler_exempt": "exit stair"
+  },
+  {
+   "id": "shaft-wet-1",
+   "type": "shaft_wet",
+   "floor": 1,
+   "x0": 0,
+   "y0": 6,
+   "x1": 3.5,
+   "y1": 7.2
+  },
+  {
+   "id": "toilet-m-1",
+   "type": "toilet",
+   "floor": 1,
+   "x0": 0,
+   "y0": 7.2,
+   "x1": 3.5,
+   "y1": 11,
+   "ceiling": 2.7
+  },
+  {
+   "id": "toilet-f-1",
+   "type": "toilet",
+   "floor": 1,
+   "x0": 0,
+   "y0": 11,
+   "x1": 3.5,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "lobby-1",
+   "type": "lobby",
+   "floor": 1,
+   "x0": 3.5,
+   "y0": 0,
+   "x1": 8,
+   "y1": 3.5,
+   "ceiling": 2.7
+  },
+  {
+   "id": "corridor-1",
+   "type": "corridor",
+   "floor": 1,
+   "x0": 3.5,
+   "y0": 3.5,
+   "x1": 5.5,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "shaft-hvac-1",
+   "type": "shaft_hvac",
+   "floor": 1,
+   "x0": 5.5,
+   "y0": 3.5,
+   "x1": 8,
+   "y1": 6
+  },
+  {
+   "id": "elec-1",
+   "type": "elec_room",
+   "floor": 1,
+   "x0": 5.5,
+   "y0": 6,
+   "x1": 8,
+   "y1": 9.5,
+   "sprinkler_exempt": "electrical room: clean agent"
+  },
+  {
+   "id": "shaft-elec-1",
+   "type": "shaft_elec",
+   "floor": 1,
+   "x0": 5.5,
+   "y0": 9.5,
+   "x1": 8,
+   "y1": 11
+  },
+  {
+   "id": "pantry-1",
+   "type": "pantry",
+   "floor": 1,
+   "x0": 5.5,
+   "y0": 11,
+   "x1": 8,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "office-1",
+   "type": "office",
+   "floor": 1,
+   "x0": 8,
+   "y0": 0,
+   "x1": 24,
+   "y1": 10.5,
+   "ceiling": 2.7
+  },
+  {
+   "id": "meeting-1",
+   "type": "meeting",
+   "floor": 1,
+   "x0": 8,
+   "y0": 10.5,
+   "x1": 14,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "cabin-1-1",
+   "type": "cabin",
+   "floor": 1,
+   "x0": 14,
+   "y0": 10.5,
+   "x1": 19,
+   "y1": 15,
+   "ceiling": 2.7
+  },
+  {
+   "id": "cabin-2-1",
+   "type": "cabin",
+   "floor": 1,
+   "x0": 19,
+   "y0": 10.5,
+   "x1": 24,
+   "y1": 15,
+   "ceiling": 2.7
+  }
+ ],
+ "columns": [
+  {
+   "x": 0.2,
+   "y": 0.2,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 0.2,
+   "y": 7.5,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 0.2,
+   "y": 14.8,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 8,
+   "y": 0.2,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 8,
+   "y": 7.5,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 8,
+   "y": 14.8,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 16,
+   "y": 0.2,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 16,
+   "y": 7.5,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 16,
+   "y": 14.8,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 23.8,
+   "y": 0.2,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 23.8,
+   "y": 7.5,
+   "w": 0.4,
+   "d": 0.4
+  },
+  {
+   "x": 23.8,
+   "y": 14.8,
+   "w": 0.4,
+   "d": 0.4
+  }
+ ],
+ "beams": [
+  {
+   "x0": 7.85,
+   "x1": 8.15,
+   "y0": 0,
+   "y1": 15,
+   "depth": 0.35
+  },
+  {
+   "x0": 15.85,
+   "x1": 16.15,
+   "y0": 0,
+   "y1": 15,
+   "depth": 0.35
+  },
+  {
+   "x0": 0,
+   "x1": 24,
+   "y0": 7.35,
+   "y1": 7.65,
+   "depth": 0.35
+  }
+ ]
+}

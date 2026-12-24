@@ -1,0 +1,5 @@
+{"discipline": "cooling", "elements": [
+{"id": "chiller", "system": "chw", "type": "cooling_unit", "shape": "box", "at": [12, 5, 8.2], "size": [2.5, 1.2, 1.5], "role": "source", "props": {"capacity_kw": 90, "cooling_load_kw": 80, "kw": 28, "note": "load is a placeholder, not a calculation"}},
+{"id": "chw-s", "system": "chw", "type": "pipe", "shape": "pipe", "dia_mm": 65, "points": [[10.8, 4.8, 8.2], [7.8, 4.8, 8.2]], "insulation_mm": 25},
+{"id": "chw-r", "system": "chw", "type": "pipe", "shape": "pipe", "dia_mm": 65, "points": [[10.8, 5.1, 8.0], [7.8, 5.1, 8.0]], "insulation_mm": 25}
+]}
